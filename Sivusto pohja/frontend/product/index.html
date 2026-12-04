@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="fi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tuote</title>
+  </head>
+  <body data-page="product">
+    <div class="site-shell">
+      <header class="site-header" id="siteHeader"></header>
+      <main id="pageContent">
+        <a class="back-link" href="/">← Takaisin kauppaan</a>
+        <p id="productStatus" class="muted" role="status">Ladataan tuotetta...</p>
+        <article class="product-detail" id="productDetail"></article>
+      </main>
+      <footer class="site-footer" id="siteFooter"></footer>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="/src/app.js"></script>
+  </body>
+</html>

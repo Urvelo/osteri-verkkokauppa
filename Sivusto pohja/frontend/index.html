@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Tutustu verkkokaupan tuotteisiin." />
+    <title>Verkkokauppa</title>
+  </head>
+  <body data-page="store">
+    <div class="site-shell">
+      <header class="site-header" id="siteHeader"></header>
+      <main id="pageContent">
+        <section class="hero">
+          <p class="eyebrow">Verkkokauppa</p>
+          <h1>Hyvät tuotteet.<br />Selkeästi esillä.</h1>
+          <p class="hero-copy">Tutustu valikoimaan ja löydä omat suosikkisi.</p>
+          <a class="button button-primary" href="#products">Tutustu tuotteisiin</a>
+        </section>
+        <section class="products-section" id="products">
+          <div class="section-heading">
+            <div><p class="eyebrow">Valikoima</p><h2>Tuotteet</h2></div>
+            <p id="catalogStatus" class="muted" role="status">Ladataan tuotteita...</p>
+          </div>
+          <div class="product-grid" id="productGrid" aria-live="polite"></div>
+        </section>
+      </main>
+      <footer class="site-footer" id="siteFooter"></footer>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="/src/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Palautuspyyntö</title>
+  </head>
+  <body data-page="returns">
+    <div class="site-shell">
+      <header class="site-header" id="siteHeader"></header>
+      <main class="content-page" id="pageContent">
+        <p class="eyebrow">Asiakaspalvelu</p>
+        <h1>Palautuspyyntö</h1>
+        <p class="muted">Kirjaudu sisään Google-tilillä, jolla teit tilauksen. Vierastilauksia ei voi vielä yhdistää asiakastiliin.</p>
+        <div id="returnsAuth"></div>
+        <p id="returnsStatus" class="muted" role="status"></p>
+        <form class="product-form" id="returnForm" hidden>
+          <label>Tilaus<select id="returnOrder" required><option value="">Valitse tilaus</option></select></label>
+          <label>Palautuksen syy<select id="returnReason" required>
+            <option value="">Valitse syy</option>
+            <option value="changed-mind">En tarvitse tuotetta</option>
+            <option value="damaged">Tuote saapui vahingoittuneena</option>
+            <option value="wrong-item">Sain väärän tuotteen</option>
+            <option value="other">Muu syy</option>
+          </select></label>
+          <label>Lisätiedot<textarea id="returnDescription" rows="4" maxlength="2000"></textarea></label>
+          <button class="button button-primary" type="submit">Lähetä palautuspyyntö</button>
+        </form>
+      </main>
+      <footer class="site-footer" id="siteFooter"></footer>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="/src/app.js"></script>
+  </body>
+</html>

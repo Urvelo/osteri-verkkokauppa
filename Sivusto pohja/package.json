@@ -1,0 +1,21 @@
+{
+  "name": "oma-verkkokauppa-pohja",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "firebase": "^13.4.0"
+  },
+  "devDependencies": {
+    "vite": "6.4.6"
+  },
+  "overrides": {
+    "@grpc/grpc-js": "1.14.7",
+    "rollup": "4.59.0"
+  }
+}

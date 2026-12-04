@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="fi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kassa</title>
+  </head>
+  <body data-page="checkout">
+    <div class="site-shell">
+      <header class="site-header" id="siteHeader"></header>
+      <main class="content-page" id="pageContent">
+        <p class="eyebrow">Turvallinen maksu</p>
+        <h1>Tilauksen yhteenveto</h1>
+        <p class="muted">Yhteystiedot ja toimitusosoite kysytään Stripen suojatussa kassassa.</p>
+        <div id="checkoutItems"></div>
+        <div class="cart-total page-cart-total"><span>Tuotteet yhteensä</span><strong id="checkoutTotal">0,00 €</strong></div>
+        <button class="button button-primary" id="checkoutButton" type="button">Siirry turvalliseen maksuun</button>
+        <p id="checkoutStatus" class="muted" role="status"></p>
+      </main>
+      <footer class="site-footer" id="siteFooter"></footer>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="/src/app.js"></script>
+  </body>
+</html>

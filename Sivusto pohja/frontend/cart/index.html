@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ostoskori</title>
+  </head>
+  <body data-page="cart">
+    <div class="site-shell">
+      <header class="site-header" id="siteHeader"></header>
+      <main class="content-page" id="pageContent">
+        <p class="eyebrow">Tilauksesi</p>
+        <h1>Ostoskori</h1>
+        <div id="cartPageItems"></div>
+        <div class="cart-total page-cart-total"><span>Tuotteet yhteensä</span><strong id="cartPageTotal">0,00 €</strong></div>
+        <a class="button button-primary" id="cartCheckoutLink" href="/checkout/">Jatka kassalle</a>
+      </main>
+      <footer class="site-footer" id="siteFooter"></footer>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="/src/app.js"></script>
+  </body>
+</html>
