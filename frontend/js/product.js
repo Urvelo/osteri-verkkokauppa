@@ -26,8 +26,8 @@
   function setSEO(p) {
     var title = pTitle(p) + ' – Erät.fi';
     var desc = pTitle(p) + ' – Osta Erät.fi verkkokaupasta. Hinta ' + shopPrice(p.salePrice).toFixed(2) + ' €. Toimitamme koko Suomeen.';
-    var url = 'https://xn--ert-rla.fi/tuote/?id=' + encodeURIComponent(p.id);
-    var img = p.image || (p.images && p.images[0]) || 'https://xn--ert-rla.fi/logo.png';
+    var url = 'https://urvelo.github.io/osteri-verkkokauppa/frontend/tuote/?id=' + encodeURIComponent(p.id);
+    var img = p.image || (p.images && p.images[0]) || 'https://urvelo.github.io/osteri-verkkokauppa/frontend/logo.png';
 
     // Meta description
     var metaDesc = document.querySelector('meta[name="description"]');

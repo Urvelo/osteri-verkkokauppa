@@ -5,4 +5,4 @@ Disallow: /kassa/
 Disallow: /tili/
 Disallow: /palautus/
 
-Sitemap: https://xn--ert-rla.fi/sitemap.xml
+Sitemap: https://urvelo.github.io/osteri-verkkokauppa/frontend/sitemap.xml
