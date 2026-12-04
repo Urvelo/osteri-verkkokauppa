@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Oma tili</title>
+  </head>
+  <body data-page="account">
+    <div class="site-shell">
+      <header class="site-header" id="siteHeader"></header>
+      <main class="content-page" id="pageContent">
+        <p class="eyebrow">Asiakastili</p>
+        <h1>Omat tilaukset</h1>
+        <div id="accountAuth"></div>
+        <p id="accountStatus" class="muted" role="status">Kirjaudu Google-tilillä nähdäksesi tilaushistoriasi.</p>
+        <div id="orderList"></div>
+      </main>
+      <footer class="site-footer" id="siteFooter"></footer>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="/src/app.js"></script>
+  </body>
+</html>
