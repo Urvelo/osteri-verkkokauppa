@@ -4,7 +4,7 @@ import path from 'path'
 
 export default defineConfig({
   plugins: [react()],
-  base: '/admin/',
+  base: '/osteri-verkkokauppa/frontend/admin/',
   build: {
     // Output to frontend/admin/ for Firebase Hosting (public dir is now "frontend")
     outDir: path.resolve(__dirname, '..', 'frontend', 'admin'),
